@@ -25,7 +25,7 @@ Fluid sizes are as simple to use as this:
 h1 { font-size: rfGrow(20pxrem, 50pxrem); }
 ```
 
-This means that your h1 will have 20px on screens that are `375px` or less and it will have 50px on screens that are 1440px wide or more. In between it will scale linearly, so at a screen of 532.5 (middle of 375 and 1440) you'll have a 35px sized h1.
+This means that your h1 will have 20px on screens that are `375px` or less and it will have 50px on screens that are `1440px` wide or more. In between it will scale linearly, so at a screen of 532.5 (middle of 375 and 1440) you'll have a 35px sized h1.
 
 ## Custom min/max values
 
