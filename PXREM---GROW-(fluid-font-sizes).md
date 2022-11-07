@@ -55,6 +55,8 @@ h2 { font-size: rfGrow(15pxrem, 30pxrem); }
 
 That means we get 20px padding @breakpoint-m and 50px padding @ 1440 (which is the default maximum).
 
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/8488586/200282358-24c1c387-3900-496b-864b-c60a9ade64c6.gif)
+
 If you wanted to also define a custom max value you'd do this:
 
 ```css
