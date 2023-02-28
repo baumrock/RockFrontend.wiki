@@ -3,6 +3,8 @@ RockFrontend can minify your assets for you (CSS and JS). There are two ways it 
 * You can specify `->minify(true)` on your styles() or scripts() array (recommended!)
 * You can enable the auto-minify-feature in the module settings and provide a filename that ends with `.min.css` or `.min.js`
 
+Also see the great tutorial by Stefan about how to use this feature here: https://processwire.com/talk/topic/28224-rockfrontend-wiki-the-new-minify-feature-and-how-to-handle-asset-loading/#comment-230988
+
 Uses [matthiasmullie/minify](https://github.com/matthiasmullie/minify)
 
 # Enabling minify() via method call
