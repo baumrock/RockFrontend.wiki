@@ -15,7 +15,7 @@ $rockfrontend->styles()
   ->minify(true);
 ```
 
-This will add `head.min.css` and `file.min.css` to your site's <head>
+This will add `head.min.css` and `file.min.css` to your site's `<head>`
 
 # Using the auto-minify-feature
 
