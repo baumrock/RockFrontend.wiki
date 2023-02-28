@@ -17,6 +17,8 @@ $rockfrontend->styles()
 
 This will add `head.min.css` and `file.min.css` to your site's `<head>`
 
+Note: This first option does work even if you have the auto-minify checkbox in the module's settings disabled!
+
 # Using the auto-minify-feature
 
 If you enable the auto-minify feature RockFrontend can automatically create and load minified versions of your assets. To use the minify feature simply add `.min` to your asset path:
