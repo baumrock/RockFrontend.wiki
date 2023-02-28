@@ -15,7 +15,9 @@ $rockfrontend->styles()
   ->minify(true);
 ```
 
-This will add `head.min.css` and `file.min.css` to your site's `<head>`. You can also minify your assets only if `debug` is disabled (for production): `->minify(!$config->debug)`
+This will add `head.min.css` and `file.min.css` to your site's `<head>`.
+
+You can also minify your assets only if `debug` is disabled (for production): `->minify(!$config->debug)`
 
 Note: This first option does work even if you have the auto-minify checkbox in the module's settings disabled!
 
