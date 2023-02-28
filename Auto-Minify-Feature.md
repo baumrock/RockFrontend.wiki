@@ -1,4 +1,4 @@
-If you enable the auto-minify feature RockFrontend can automatically create and load minified versions of your assets. It does not do it 100% automatically to let you have control over what you which assets you want to minify and which not.
+If you enable the auto-minify feature RockFrontend can automatically create and load minified versions of your assets. It does not do it 100% automatically to let you have control over which assets you want to minify and which not.
 
 To use the minify feature simply add `.min` to your asset path:
 
